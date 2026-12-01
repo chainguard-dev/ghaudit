@@ -4,8 +4,12 @@
 name: e2e presubmit test
 
 on:
-  pull_request_target:
+  pull_request:
     branches: ["main"]
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.head_ref || github.ref }}
+  cancel-in-progress: true
 
 permissions: {}
 
@@ -13,11 +17,15 @@ jobs:
   e2e-presubmit-test:
     runs-on: ubuntu-latest
 
-    # This is running untrusted code in a public repository as pull_request_target.
+    # Fork and Dependabot PRs cannot mint the octo-sts token, so they skip.
+    # A job skipped by its condition still reports success to the required check.
+    if: github.event.pull_request.head.repo.full_name == github.repository && github.actor != 'dependabot[bot]'
+
+    # This runs pull request code with an octo-sts token, for same-repo branches only.
     # Seek a security review before changing any aspect of this workflow.
     permissions:
-      contents: read
-      id-token: write
+      contents: read  # Clone the repository
+      id-token: write # Federate with octo-sts for the presubmit-testing identity
 
     steps:
     - uses: step-security/harden-runner@aebdcf6156ab6691adf63218240e476564a1ed4c # v2.23.0
