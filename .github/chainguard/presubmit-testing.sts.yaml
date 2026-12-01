@@ -4,7 +4,7 @@
 issuer: https://token.actions.githubusercontent.com
 subject: repo:chainguard-dev/ghaudit:pull_request
 claim_pattern:
-  workflow_ref: chainguard-dev/ghaudit/\.github/workflows/presubmit-testing\.yaml@refs/(heads/main|pull/[0-9]+/merge)
+  workflow_ref: chainguard-dev/ghaudit/\.github/workflows/presubmit-testing\.yaml@refs/pull/[0-9]+/merge
 
 # The workflow runs pull request code with this token, for same-repo branches only.
 # Seek a security review before changing these permissions.
