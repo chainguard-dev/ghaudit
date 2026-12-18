@@ -124,7 +124,7 @@ jobs:
       - uses: chainguard-dev/actions/eof-newline@c66754a60e304cf975e46082140547262fbe76f4 # v1.8.4
         if: ${{ always() }}
 
-      - uses: chainguard-actions/reviewdog-action-misspell@f31accef3c70f60bae8cc3eb7b67c6c62cfc22d5 # v1.31.1
+      - uses: chainguard-actions/reviewdog-action-misspell@920e28c924770b8371859d28fca71022c8ef0608 # v1.31.1
         if: ${{ always() }}
         with:
           github_token: ${{ secrets.github_token }}
