@@ -23,7 +23,7 @@ jobs:
       contents: read
 
     steps:
-      - uses: step-security/harden-runner@a0aec960f8e7f7f2a0335a089fb53d28a4bedeab # v2.24.0
+      - uses: step-security/harden-runner@2729a7c62761011636927c1fdd6ae297c79cf96c # v2.24.1
         with:
           egress-policy: audit
 
@@ -38,7 +38,7 @@ jobs:
           go-version-file: './go.mod'
           check-latest: true
 
-      - uses: chainguard-dev/actions/gofmt@66cc166db82dbe7322a81f751e1208ec9ce7d96b # v1.8.5
+      - uses: chainguard-dev/actions/gofmt@6c11b2df20bd863e112f1e122e2b2e07248e8464 # v1.8.6
         with:
           args: -s
 
@@ -50,7 +50,7 @@ jobs:
       contents: read
 
     steps:
-      - uses: step-security/harden-runner@a0aec960f8e7f7f2a0335a089fb53d28a4bedeab # v2.24.0
+      - uses: step-security/harden-runner@2729a7c62761011636927c1fdd6ae297c79cf96c # v2.24.1
         with:
           egress-policy: audit
 
@@ -65,7 +65,7 @@ jobs:
           go-version-file: './go.mod'
           check-latest: true
 
-      - uses: chainguard-dev/actions/goimports@66cc166db82dbe7322a81f751e1208ec9ce7d96b # v1.8.5
+      - uses: chainguard-dev/actions/goimports@6c11b2df20bd863e112f1e122e2b2e07248e8464 # v1.8.6
 
   golangci-lint:
     name: golangci-lint
@@ -76,7 +76,7 @@ jobs:
       pull-requests: read
 
     steps:
-      - uses: step-security/harden-runner@a0aec960f8e7f7f2a0335a089fb53d28a4bedeab # v2.24.0
+      - uses: step-security/harden-runner@2729a7c62761011636927c1fdd6ae297c79cf96c # v2.24.1
         with:
           egress-policy: audit
 
@@ -103,7 +103,7 @@ jobs:
       contents: read
 
     steps:
-      - uses: step-security/harden-runner@a0aec960f8e7f7f2a0335a089fb53d28a4bedeab # v2.24.0
+      - uses: step-security/harden-runner@2729a7c62761011636927c1fdd6ae297c79cf96c # v2.24.1
         with:
           egress-policy: audit
 
@@ -118,13 +118,13 @@ jobs:
           go-version-file: './go.mod'
           check-latest: true
 
-      - uses: chainguard-dev/actions/trailing-space@66cc166db82dbe7322a81f751e1208ec9ce7d96b # v1.8.5
+      - uses: chainguard-dev/actions/trailing-space@6c11b2df20bd863e112f1e122e2b2e07248e8464 # v1.8.6
         if: ${{ always() }}
 
-      - uses: chainguard-dev/actions/eof-newline@66cc166db82dbe7322a81f751e1208ec9ce7d96b # v1.8.5
+      - uses: chainguard-dev/actions/eof-newline@6c11b2df20bd863e112f1e122e2b2e07248e8464 # v1.8.6
         if: ${{ always() }}
 
-      - uses: chainguard-actions/reviewdog-action-misspell@920e28c924770b8371859d28fca71022c8ef0608 # v1.31.1
+      - uses: chainguard-actions/reviewdog-action-misspell@4e78b0085a99d4bfa6b1b4f0b2fd850c50c9b198 # v1.31.2
         if: ${{ always() }}
         with:
           github_token: ${{ secrets.github_token }}
