@@ -19,5 +19,5 @@ golang.org/x/oauth2 v0.38.0 h1:uW7XQbcu1eoiQS7uMJvLOjPMl04bTbmY1VeRPxvbspI=
 golang.org/x/oauth2 v0.38.0/go.mod h1:IxwZNxUULJmpBFf9K/9NTMSIfZZuvuTy1gGxhigP/58=
 golang.org/x/xerrors v0.0.0-20191204190536-9bdfabe68543/go.mod h1:I/5z698sn9Ka8TeJc9MKroUUfqBBauWjQqLJ2OPfmY0=
 gopkg.in/check.v1 v0.0.0-20161208181325-20d25e280405/go.mod h1:Co6ibVJAznAaIkqp8huTwlJQCZ016jof/cbN4VW5Yz0=
-k8s.io/apimachinery v0.37.4 h1:3Rljh1RoRMWTDya7/vk7vK/7zlpatNpppTJxqktk6gs=
-k8s.io/apimachinery v0.37.4/go.mod h1:ochKhHwssTiiYVKb6zq5Y2QgPEob2IwB1J/TvEzgfwo=
+k8s.io/apimachinery v0.38.0 h1:X3Uwhd8mbdR71km4PoGATRMs++/DvLC/xtwaQnyiByM=
+k8s.io/apimachinery v0.38.0/go.mod h1:wPvcYl5O5p68xGrJyLLTUHXZR3030eSB1tvwwyeZujA=
