@@ -38,7 +38,7 @@ jobs:
           go-version-file: './go.mod'
           check-latest: true
 
-      - uses: chainguard-dev/actions/gofmt@6c11b2df20bd863e112f1e122e2b2e07248e8464 # v1.8.6
+      - uses: chainguard-dev/actions/gofmt@0863f45219c1d06a5b4e5673ac9c479e0c584fa3 # v1.8.8
         with:
           args: -s
 
@@ -65,7 +65,7 @@ jobs:
           go-version-file: './go.mod'
           check-latest: true
 
-      - uses: chainguard-dev/actions/goimports@6c11b2df20bd863e112f1e122e2b2e07248e8464 # v1.8.6
+      - uses: chainguard-dev/actions/goimports@0863f45219c1d06a5b4e5673ac9c479e0c584fa3 # v1.8.8
 
   golangci-lint:
     name: golangci-lint
@@ -118,10 +118,10 @@ jobs:
           go-version-file: './go.mod'
           check-latest: true
 
-      - uses: chainguard-dev/actions/trailing-space@6c11b2df20bd863e112f1e122e2b2e07248e8464 # v1.8.6
+      - uses: chainguard-dev/actions/trailing-space@0863f45219c1d06a5b4e5673ac9c479e0c584fa3 # v1.8.8
         if: ${{ always() }}
 
-      - uses: chainguard-dev/actions/eof-newline@6c11b2df20bd863e112f1e122e2b2e07248e8464 # v1.8.6
+      - uses: chainguard-dev/actions/eof-newline@0863f45219c1d06a5b4e5673ac9c479e0c584fa3 # v1.8.8
         if: ${{ always() }}
 
       - uses: chainguard-actions/reviewdog-action-misspell@4e78b0085a99d4bfa6b1b4f0b2fd850c50c9b198 # v1.31.2
